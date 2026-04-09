@@ -1,0 +1,15 @@
+target/
+.classpath
+.project
+.settings/
+.vscode/
+.idea/
+*.class
+*.jar
+*.log
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+.env.local
